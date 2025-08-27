@@ -1,0 +1,123 @@
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* for english  */
+@font-face {
+  font-family: "BwSurco";
+  src: url("./fonts/BwSurco-Bold.otf") format("otf");
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+0030-0039, U+06F0-06F9;
+}
+
+/* for farsi */
+@font-face {
+  font-family: "IRANSans";
+  src: url("./fonts/eot/IRANSansWeb(FaNum).eot") format("eot"),
+    url("./fonts/woff2/IRANSansWeb(FaNum).woff2") format("woff2"),
+    url("./fonts/ttf/IRANSansWeb(FaNum).ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "IRANSans";
+  src: url("./fonts/eot/IRANSansWeb(FaNum)_Bold.eot") format("eot"),
+    url("./fonts/woff2/IRANSansWeb(FaNum)_Bold.woff2") format("woff2"),
+    url("./fonts/ttf/IRANSansWeb(FaNum)_Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "IRANSans";
+  src: url("./fonts/eot/IRANSansWeb(FaNum)_Light.eot") format("eot"),
+    url("./fonts/woff2/IRANSansWeb(FaNum)_Light.woff2") format("woff2"),
+    url("./fonts/ttf/IRANSansWeb(FaNum)_Light.ttt") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "IRANSans";
+  src: url("./fonts/eot/IRANSansWeb(FaNum)_UltraLight.eot") format("eot");
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "IRANSans";
+  src: url("./fonts/eot/IRANSansWeb(FaNum)_Medium.eot") format("eot");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.en-bold {
+  font-family: 'BwSurco', Helvetica, sans-serif;
+  font-weight: 700;
+}
+.en-nums{
+  font-family: 'BwSurco', Helvetica, sans-serif;
+  font-weight: 400;
+}
+body {
+  font-family: 'IRANSans', sans-serif;
+  font-weight: 400;
+}
+
+.ellipse {
+  width: 244px;
+  height: 244px;
+  background: linear-gradient(180deg, rgba(83, 80, 158, 0.6) 0%, rgba(83, 80, 158, 0) 100%);
+
+
+}
+.ai-border {
+  border: 1px solid;
+  border-image-source: linear-gradient(90deg, #FF862F, #F85A5A, #70B8FB, #A050E6);
+  border-image-slice: 1;
+  border-radius: 16px;
+  padding: 16px; 
+  display: inline-block;
+
+}
+
+/* مخفی‌سازی Scrollbar در مرورگرهای مختلف */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+.show-map-button-bg{
+  background-image: url('./assets/MapDarkImage (1).png');
+  background-position: center;
+  background-clip: border-box;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.receiptBackground{
+  background-image: url(./assets/receiptBackground.png);
+  background-position: center;
+  background-clip: border-box;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
